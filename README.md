@@ -1,10 +1,10 @@
-# Azure Active Directory 入門
+# Microsoft Entra ID 入門
 
 # ラボマニュアル
 
 ## はじめに
 
-本マニュアルはCTCテクノロジー主催「[Azure Active Directory 入門](https://www.school.ctc-g.co.jp/course/P690.html)」のラボマニュアルになります。
+本マニュアルはCTCテクノロジー主催「[Microsoft Entra ID 入門](https://www.school.ctc-g.co.jp/course/P690.html)」のラボマニュアルになります。
 
 
 
