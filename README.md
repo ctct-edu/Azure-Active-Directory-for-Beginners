@@ -4,7 +4,7 @@
 
 ## はじめに
 
-本マニュアルはCTCテクノロジー主催「[Microsoft Entra ID 入門](https://www.school.ctc-g.co.jp/course/P690.html)」のラボマニュアルになります。
+本マニュアルはCTCテクノロジー主催「[**Microsoft Entra ID (旧称 Azure Active Directory) 入門**](https://www.school.ctc-g.co.jp/course/P605.html)」のラボマニュアルになります。
 
 
 
